@@ -10,7 +10,7 @@
 
 ## 许可证
 
-本项目采用 [MIT License](LICENSE.md) 开源许可证。
+本项目采用 [GPL-3.0 License](LICENSE) 开源许可证。
 
 ## 功能简介
 
